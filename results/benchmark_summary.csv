@@ -1,0 +1,6 @@
+task,system,baseline_ms,optimized_ms,baseline_documents_examined,optimized_documents_examined,optimization
+Santa Barbara restaurants,PostgreSQL,178,173,,,Indexes and predicate pushdown
+Philadelphia alcohol-serving businesses,PostgreSQL,160,140,,,CTEs and predicate pushdown
+Florida table-service check-ins,PostgreSQL,208,177,,,Pre-aggregation before joins
+Cocktail review text search,MongoDB,2680,172,1401219,21163,Compound text/rating/date index
+Doctor business open days,MongoDB,46,56,30069,731,Category/hours index

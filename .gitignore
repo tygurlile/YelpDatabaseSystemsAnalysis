@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS / editors
+.DS_Store
+.vscode/*.log
+
+# Local databases and logs
+*.log
+*.pid
+
+# Yelp data and generated artifacts
+# Keep only the documentation files inside data/.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Benchmark output generated locally
+results/explain/
+results/raw/
+
+# Local Yelp data
+data/yelp_dataset/
+data/raw/
+
+# Local settings and generated files
+.env
+.DS_Store
+results/explain/
+__pycache__/
+.ipynb_checkpoints/

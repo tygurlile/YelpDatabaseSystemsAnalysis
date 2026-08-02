@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Yelp Database Benchmark: PostgreSQL vs. MongoDB"
+message: "Please credit the four project authors when reusing this work."
+type: software
+authors:
+  - family-names: Huynh
+    given-names: Keristy
+  - family-names: Ko
+    given-names: Audrey
+  - family-names: Lagrange
+    given-names: Elena
+  - family-names: Oglesby
+    given-names: Lily
+version: 1.0.0
+date-released: 2024-12-09

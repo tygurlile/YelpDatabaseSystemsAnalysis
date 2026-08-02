@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yelp-database-benchmark"
+version = "1.0.0"
+description = "Reproducible PostgreSQL and MongoDB benchmark using the Yelp Open Dataset."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  {name = "Keristy Huynh"},
+  {name = "Audrey Ko"},
+  {name = "Elena Lagrange"},
+  {name = "Lily Oglesby"},
+]
+dependencies = [
+  "pandas>=2.1,<3",
+  "psycopg[binary]>=3.1,<4",
+  "pymongo>=4.6,<5",
+  "python-dotenv>=1.0,<2",
+]
+
+[project.optional-dependencies]
+notebooks = [
+  "ipykernel>=6.29,<7",
+  "jupyterlab>=4.1,<5",
+  "matplotlib>=3.8,<4",
+]
+dev = [
+  "pytest>=8,<9",
+  "ruff>=0.5,<1",
+]
+
+[project.scripts]
+yelp-benchmark = "yelp_benchmark.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
