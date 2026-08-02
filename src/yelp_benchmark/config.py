@@ -22,7 +22,7 @@ class Settings:
     mongodb_database: str
 
     @classmethod
-    def from_env(cls) -> "Settings":
+    def from_env(cls) -> Settings:
         load_dotenv()
         settings = cls(
             data_dir=Path(os.getenv("YELP_DATA_DIR", "data/raw")).expanduser().resolve(),
